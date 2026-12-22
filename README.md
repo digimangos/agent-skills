@@ -30,6 +30,10 @@ Without APM, copy the folders under `skills/` into your project's `.agents/skill
 - **Labels:** `awaiting-clarification`, `ready-for-planning` and `ready-for-implementation` track clarification and planning.
 - **Technical contact:** the GitHub user named in `AGENTS.md` or the `TECHNICAL_CONTACT` Actions variable answers architectural questions.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), and [SECURITY.md](SECURITY.md) for private reporting. Please follow the [code of conduct](CODE_OF_CONDUCT.md).
+
 ## License
 
-[ISC](LICENSE)
+Licensed under [ISC](LICENSE).
