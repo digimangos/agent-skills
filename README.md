@@ -6,7 +6,7 @@ Skills for running a GitHub Issues backlog with coding agents: capture and plan 
 | --- | --- |
 | [github-backlog-planning](skills/github-backlog-planning/SKILL.md) | Capture requirements and plan or triage work in GitHub Issues and Projects |
 | [github-issue-delivery](skills/github-issue-delivery/SKILL.md) | Implement ready issues and review or merge their pull requests |
-| [issue-clarification](skills/issue-clarification/SKILL.md) | Turn an issue into a plain-English user story with testable acceptance criteria |
+| [github-issue-clarification](skills/github-issue-clarification/SKILL.md) | Turn an issue into a plain-English user story with testable acceptance criteria |
 | [repository-understanding-and-adrs](skills/repository-understanding-and-adrs/SKILL.md) | Trace repository structure for code context and record architecture decisions |
 
 The skills link to each other, so install them together.

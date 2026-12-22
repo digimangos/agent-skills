@@ -1,5 +1,5 @@
 ---
-name: issue-clarification
+name: github-issue-clarification
 description: Clarify a GitHub issue into a plain-English user story with testable acceptance criteria by asking ranked questions in comments and integrating the answers. Use when asked to clarify, refine or triage the requirements of an issue.
 ---
 
