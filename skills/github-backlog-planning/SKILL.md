@@ -15,4 +15,4 @@ description: Capture requirements and plan or triage work in GitHub Issues and P
 - Split a story into Tasks by component or contract when they can be independently tested and reviewed. Keep deliverables bounded; avoid overlapping edits and duplicate assignments. Use native `blocked by` links between dependent Tasks and reflect blockers in the Project. Split out ready work without dropping real dependencies.
 - Close a User Story only when its required Tasks and acceptance evidence are complete.
 
-See [delivery](../github-issue-delivery/SKILL.md). For code context and architecture decisions, follow the backlog repository's `AGENTS.md`.
+See [delivery](../github-issue-delivery/SKILL.md) and [repository discovery and ADRs](../repository-understanding-and-adrs/SKILL.md).
