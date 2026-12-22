@@ -30,6 +30,8 @@ Without APM, copy the folders under `skills/` into your project's `.agents/skill
 - **Labels:** `awaiting-clarification`, `ready-for-planning` and `ready-for-implementation` track clarification and planning.
 - **Technical contact:** the GitHub user named in `AGENTS.md` or the `TECHNICAL_CONTACT` Actions variable answers architectural questions.
 
+The [agentic-planning-template](https://github.com/digimangos/agentic-planning-template) sets all of this up for a Home repository and installs these skills with APM.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), and [SECURITY.md](SECURITY.md) for private reporting. Please follow the [code of conduct](CODE_OF_CONDUCT.md).
